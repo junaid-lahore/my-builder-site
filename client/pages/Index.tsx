@@ -163,7 +163,7 @@ export default function Index() {
       text: "Flexible timings allowed me to learn while managing my job. Highly recommended!",
       rating: 5,
       image:
-        "image/profile2.jpeg",
+        "image/bablu.jpg",
     },
   ];
 
