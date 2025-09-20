@@ -16,7 +16,17 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
+from django.urls import path, include  # ✅ add 'include' here
+from django.http import HttpResponse
+from api import views
+from api.views import welcome
 
 urlpatterns = [
+    path('', lambda request: HttpResponse("Welcome to Al-Duha API!")),
     path('admin/', admin.site.urls),
+    path("api/", include("accounts.urls")),
+    path('api/welcome/', welcome),
+    path("api/items/", views.items_list, name="items-list"),
 ]
+
+
